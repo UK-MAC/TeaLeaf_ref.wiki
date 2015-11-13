@@ -10,7 +10,7 @@ I increased eps to 1.0e-15 and it takes 33 ish.
 
 Flat omp is slow so I need to look at first touch and numa issues.
 
-13/11/15
+13/11/15 - Richard P. Smedley-Stevenson
 
 Commit 338 on branch dev/deflation is functionally correct provided we uncomment:
 "inner_use_ppcg = .TRUE.".
