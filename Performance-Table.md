@@ -9,7 +9,7 @@
 |[E5-2698] (http://ark.intel.com/products/94033/Intel-Xeon-Phi-Processor-7210-16GB-1_30-GHz-64-core) (64c KNL) |  1.3 (1.5)    | 64 / 1 | 4.22  |
 |[E5-2698] (http://ark.intel.com/products/94033/Intel-Xeon-Phi-Processor-7210-16GB-1_30-GHz-64-core) (64c KNL) |  1.3 (1.5)     | 1 / 64 | 2.59  |
 
-- [Broadwell mpi]
-- [Broadwell omp]
-- [KNL mpi]
-- [KNL omp]
+- [[Broadwell mpi]]
+- [[Broadwell omp]]
+- [[KNL mpi]]
+- [[KNL omp]]
