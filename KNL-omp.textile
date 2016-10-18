@@ -1,4 +1,4 @@
- 
+<pre><code>
    Tea Version    1.401
        MPI Version
     OpenMP Version
@@ -243,3 +243,4 @@ Tea Reset             :          0.0016          0.0607
 Set Field             :          0.0000          0.0000
 Total                 :          2.5678         99.1685
 The Rest              :          0.0215          0.8315
+</code></pre>
