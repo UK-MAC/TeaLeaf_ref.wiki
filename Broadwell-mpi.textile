@@ -1,5 +1,5 @@
- 
-   Tea Version    1.401
+<pre><code>
+Tea Version    1.401
        MPI Version
     OpenMP Version
    Task Count     28
@@ -244,3 +244,4 @@ Tea Reset             :          0.0027          0.1486
 Set Field             :          0.0000          0.0000
 Total                 :          1.8377         99.9152
 The Rest              :          0.0016          0.0848
+</code></pre>
